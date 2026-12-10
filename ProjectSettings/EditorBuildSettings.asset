@@ -5,8 +5,24 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/StartScreen.unity
+    guid: 49118ed1048b11945be192d313f11a01
+  - enabled: 1
+    path: Assets/Scenes/The Office at the Paper.unity
+    guid: 07dc5aeb3e649d64e8546a1cf01f5e5c
+  - enabled: 1
+    path: Assets/Scenes/Home of MC.unity
+    guid: ed439a253246a5349bf68fdf672b207d
+  - enabled: 1
+    path: Assets/Scenes/TheCity.unity
+    guid: 7e6d3f4e5d896154ab4438845532ac3e
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 6da0d73c3aceea24bad9c171e7b02110
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
